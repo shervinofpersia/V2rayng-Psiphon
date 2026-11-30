@@ -1,6 +1,6 @@
 ☬Exclusive SHΞN™ made
 Live Config Collector
-Last update: 2026-11-30 06:21:16      Total configs: 110   Next refresh: 6:31 AM
+Last update: 2026-11-30 16:03:14      Total configs: 110   Next refresh: 4:13 PM
 
 ========== SOCKS ==========
 socks://Og@188.136.197.31:10808#☬SHΞN™
