@@ -1,6 +1,6 @@
 ☬Exclusive SHΞN™ made
 Live Config Collector
-Last update: 2026-12-13 05:46:42      Total configs: 96   Next refresh: 5:56 AM
+Last update: 2026-12-13 19:31:50      Total configs: 101   Next refresh: 7:41 PM
 
 ========== V2RAY NORMAL (vless, vmess, ss, trojan) ==========
 vless://63c5f8b3-3d3d-46a9-ae1f-58635cdaf891@185.121.179.122:443?security=reality&amp;encryption=none&amp;pbk=wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=de.stream-node6.com&amp;sid=98753667b2406829#☬SHΞN™
@@ -94,6 +94,11 @@ vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.253:8010?mode=auto&amp;pat
 vless://2c503dae-01ce-48f3-9cca-2bfd360d0e5a@pl5.starmy.store:443?security=reality&amp;encryption=none&amp;pbk=qPOGBkAI43ljz30wiuldy-99drHjAzZRo8ihELJbaU8&amp;headerType=none&amp;fp=edge&amp;spx=%2F&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=pl5.starmy.store&amp;sid=0f8671ebcdfb3d6b#☬SHΞN™
 vless://864d04fe-b664-431a-fdc4-455ded6c8938@46.203.233.70:15785?security=reality&amp;encryption=none&amp;pbk=mRKBERszJtP2vL6peLVkAsTrnRJdbRigzUjYvb-K534&amp;headerType=none&amp;fp=chrome&amp;spx=%2F&amp;type=tcp&amp;sni=dl.google.com#☬SHΞN™
 vless://9aaf9df9-fb14-4557-8ad3-5c9e7e02aa76@deployraven.videostockmarket.org:443?path=%2Fmedia%2Fws%2F&amp;security=tls&amp;encryption=none&amp;insecure=0&amp;fp=firefox&amp;type=ws&amp;allowInsecure=0&amp;sni=deployraven.videostockmarket.org#☬SHΞN™
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTozdHJoYXd4eXRleDZnajkz@57.129.138.142:8080#☬SHΞN™
+vless://71f14140-5bbc-4168-a6dc-add200de9ea5@static.191.66.222.5.clients.your-server.de:443?security=tls&amp;encryption=none&amp;insecure=0&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;allowInsecure=0&amp;flow=xtls-rprx-vision&amp;sni=TcpTlsDigikaLa.SavfaSf.iR.#☬SHΞN™
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@198.244.202.215:19999#☬SHΞN™
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@leviko-ch2300.shopingggg.ir:19999#☬SHΞN™
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@leviko-it5253.shopingggg.ir:19999#☬SHΞN™
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.166.88.189:19999#☬SHΞN™
 vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.228:2096?path=%2Fcdn%2Fv3%2Flive&amp;security=tls&amp;encryption=none&amp;insecure=0&amp;host=st3b6e5.rumedia-cdn.com&amp;fp=firefox&amp;type=ws&amp;allowInsecure=0&amp;sni=st3b6e5.rumedia-cdn.com#☬SHΞN™
 vless://e2f3ddd0-10f1-421f-b684-4c943986da65@45.86.61.133:443?security=reality&amp;encryption=none&amp;pbk=GwjzHvbNB5Wn6Jj7E3WSc5pc32bjeJCvv9yf0ibDnRs&amp;headerType=none&amp;fp=qq&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=deepl.com&amp;sid=15affa0af66dfc79#☬SHΞN™
