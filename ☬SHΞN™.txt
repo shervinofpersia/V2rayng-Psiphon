@@ -1,6 +1,6 @@
 ☬Exclusive SHΞN™ made
 Live Config Collector
-Last update: 2026-12-19 01:52:59      Total configs: 94   Next refresh: 2:02 AM
+Last update: 2026-12-19 04:57:07      Total configs: 94   Next refresh: 5:07 AM
 
 ========== V2RAY NORMAL (vless, vmess, ss, trojan) ==========
 vless://3a308c69-233d-4f01-95cb-e9a3e394ee5f@gmb.khinikadze.com:443?security=reality&amp;encryption=none&amp;pbk=myZ1bQgoznajR6Mb_CDb6X4S3vCAfNPLSt9VRr2Q6SE&amp;headerType=none&amp;fp=firefox&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=gmb.khinikadze.com#☬SHΞN™
