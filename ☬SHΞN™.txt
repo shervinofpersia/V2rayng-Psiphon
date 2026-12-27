@@ -1,6 +1,6 @@
 ☬Exclusive SHΞN™ made
 Live Config Collector
-Last update: 2026-12-27 02:34:40      Total configs: 84   Next refresh: 2:44 AM
+Last update: 2026-12-27 05:57:23      Total configs: 84   Next refresh: 6:07 AM
 
 ========== V2RAY NORMAL (vless, vmess, ss, trojan) ==========
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@134.195.199.25:19999#☬SHΞN™
