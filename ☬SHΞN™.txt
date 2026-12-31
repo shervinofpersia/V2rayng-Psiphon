@@ -1,6 +1,6 @@
 ☬Exclusive SHΞN™ made
 Live Config Collector
-Last update: 2026-12-31 14:28:01      Total configs: 102   Next refresh: 2:38 PM
+Last update: 2026-12-31 21:51:16      Total configs: 112   Next refresh: 10:01 PM
 
 ========== V2RAY NORMAL (vless, vmess, ss, trojan) ==========
 vless://576e7234-470e-4fef-b094-6d1ddad49d35@aws49-1d3e.ir-learn.com:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Da6v18wfw23q4e7e60juzjt2nhfqre1mh0ak05aw5egfkeezk1p598t4orqyylbyo&amp;security=tls&amp;alpn=http%2F1.1&amp;encryption=none&amp;insecure=0&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=aws49-1d3e.ir-learn.com#☬SHΞN™
@@ -98,6 +98,16 @@ ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206STlTSVNrdW9RRUxXWC9NM2pYbUoyNWpGWlZmZnZPYmp
 vless://70c12908-1c31-416a-871c-aac1434e6408@meli-shekanpars.netbazshop.ir:5757?mode=stream-up&amp;path=%2F&amp;security=&amp;encryption=mlkem768x25519plus.native.0rtt.iN0WGQbCfgm8viLq7mfI7YpiYJ9nqxB04gFGR1LDnEg&amp;extra=%7B%22mode%22%3A%22stream-up%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&amp;host=cafeariel.ir&amp;type=xhttp#☬SHΞN™
 vmess://eyJhZGQiOiJ3d3cuZ3B0Y2xvdWRhaS5jb20iLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZTcwYTViNzAtZjYzYy00NDUwLWFmOGItOTQ5OTBjZGY4MGMwIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL3RydXRoIiwicGNzIjoiIiwicG9ydCI6IjQ0MyIsInBzIjoi4pisU0jOnk7ihKIiLCJzY3kiOiJhdXRvIiwic25pIjoid3d3LmdwdGNsb3VkYWkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@57.129.76.107:19999#☬SHΞN™
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.99.190.252:19999#☬SHΞN™
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.109.228.76:19999#☬SHΞN™
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.99.189.251:19999#☬SHΞN™
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Lzh1S1gwSWpYd1B4NU8yd1k3bm9UK0pCakxERkl2Tk9TUFFKVmpaSkpHTT0@52.209.66.43:443#☬SHΞN™
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.162.152.6:19999#☬SHΞN™
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.99.189.71:19999#☬SHΞN™
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.99.190.36:19999#☬SHΞN™
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6WDNCS0djeFVnSFlLVGhEc3lvY2pEMmtTRFJPVm5sMi9SSDY5L3V6TEg1OD0@34.241.106.94:443#☬SHΞN™
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@162.19.28.118:19999#☬SHΞN™
+vless://ca4281a7-6331-4c16-ad73-482aa56d47e6@3.173.53.133:443?path=%2F&amp;security=tls&amp;alpn=http%2F1.1&amp;encryption=none&amp;insecure=0&amp;host=d14jyezfrcyf60.cloudfront.net&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=d14jyezfrcyf60.cloudfront.net#☬SHΞN™
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@186.190.215.171:19999#☬SHΞN™
 vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@9.247.23.209:443?security=reality&amp;encryption=none&amp;pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&amp;headerType=none&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=mother-earth.fyi#☬SHΞN™
 vless://f592a058-bfb6-447e-b849-fd169b65b301@103.162.14.250:25272?security=reality&amp;encryption=none&amp;pbk=G5fbtso9OktJfpHqg7demmUt8zfjnnEAL_QDRqvOzEU&amp;headerType=http&amp;fp=chrome&amp;type=tcp&amp;sni=www.cloudflare.com&amp;sid=f3a10622fe#☬SHΞN™
